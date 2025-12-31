@@ -1,6 +1,8 @@
 
 A small fun project that simulates a double pendulum I made in a weekend to learn a bit about Lagrangian Mechanics. It has implemented
+
   -Simple GUI in ImGUI.
+  
   -RK4 Integration
   
 
